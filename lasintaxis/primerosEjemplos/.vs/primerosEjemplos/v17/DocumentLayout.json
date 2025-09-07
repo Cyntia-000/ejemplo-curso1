@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cynti\\OneDrive\\Desktop\\cursoc#_prog3\\primerosEjemplos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8CB0154-2BD0-4818-AEE8-751FB431D9EF}|ejemplo2\\ejemplo2.csproj|c:\\users\\cynti\\onedrive\\desktop\\cursoc#_prog3\\primerosejemplos\\ejemplo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8CB0154-2BD0-4818-AEE8-751FB431D9EF}|ejemplo2\\ejemplo2.csproj|solutionrelative:ejemplo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57BBC2C2-F320-4C4C-A39A-E745B7E7600A}|ejemplo1dvideo\\ejemplo1dvideo.csproj|c:\\users\\cynti\\onedrive\\desktop\\cursoc#_prog3\\primerosejemplos\\ejemplo1dvideo\\ejemplo1dvideo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{57BBC2C2-F320-4C4C-A39A-E745B7E7600A}|ejemplo1dvideo\\ejemplo1dvideo.csproj|solutionrelative:ejemplo1dvideo\\ejemplo1dvideo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57BBC2C2-F320-4C4C-A39A-E745B7E7600A}|ejemplo1dvideo\\ejemplo1dvideo.csproj|c:\\users\\cynti\\onedrive\\desktop\\cursoc#_prog3\\primerosejemplos\\ejemplo1dvideo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57BBC2C2-F320-4C4C-A39A-E745B7E7600A}|ejemplo1dvideo\\ejemplo1dvideo.csproj|solutionrelative:ejemplo1dvideo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cynti\\OneDrive\\Desktop\\cursoc#_prog3\\primerosEjemplos\\ejemplo2\\Program.cs",
+              "RelativeDocumentMoniker": "ejemplo2\\Program.cs",
+              "ToolTip": "C:\\Users\\cynti\\OneDrive\\Desktop\\cursoc#_prog3\\primerosEjemplos\\ejemplo2\\Program.cs",
+              "RelativeToolTip": "ejemplo2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T12:53:39.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ejemplo1dvideo.csproj",
+              "DocumentMoniker": "C:\\Users\\cynti\\OneDrive\\Desktop\\cursoc#_prog3\\primerosEjemplos\\ejemplo1dvideo\\ejemplo1dvideo.csproj",
+              "RelativeDocumentMoniker": "ejemplo1dvideo\\ejemplo1dvideo.csproj",
+              "ToolTip": "C:\\Users\\cynti\\OneDrive\\Desktop\\cursoc#_prog3\\primerosEjemplos\\ejemplo1dvideo\\ejemplo1dvideo.csproj",
+              "RelativeToolTip": "ejemplo1dvideo\\ejemplo1dvideo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-17T12:52:05.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cynti\\OneDrive\\Desktop\\cursoc#_prog3\\primerosEjemplos\\ejemplo1dvideo\\Program.cs",
+              "RelativeDocumentMoniker": "ejemplo1dvideo\\Program.cs",
+              "ToolTip": "C:\\Users\\cynti\\OneDrive\\Desktop\\cursoc#_prog3\\primerosEjemplos\\ejemplo1dvideo\\Program.cs",
+              "RelativeToolTip": "ejemplo1dvideo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T12:42:55.002Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

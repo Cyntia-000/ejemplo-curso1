@@ -1,0 +1,8 @@
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ciclos\obj\Debug\ciclos.csproj.AssemblyReference.cache
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ciclos\obj\Debug\ciclos.csproj.CoreCompileInputs.cache
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ciclos\bin\Debug\ciclos.exe.config
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ciclos\bin\Debug\ciclos.exe
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ciclos\bin\Debug\ciclos.pdb
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ciclos\obj\Debug\ciclos.exe
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ciclos\obj\Debug\ciclos.pdb
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ciclos\obj\Debug\ciclos.exe.config

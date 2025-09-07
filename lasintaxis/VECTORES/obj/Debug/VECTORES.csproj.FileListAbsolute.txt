@@ -1,0 +1,2 @@
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\VECTORES\obj\Debug\VECTORES.csproj.AssemblyReference.cache
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\VECTORES\obj\Debug\VECTORES.csproj.CoreCompileInputs.cache

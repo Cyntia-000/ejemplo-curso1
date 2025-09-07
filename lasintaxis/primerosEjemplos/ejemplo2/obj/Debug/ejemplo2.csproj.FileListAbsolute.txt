@@ -1,0 +1,8 @@
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo2\bin\Debug\ejemplo2.exe.config
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo2\bin\Debug\ejemplo2.exe
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo2\bin\Debug\ejemplo2.pdb
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo2\obj\Debug\ejemplo2.csproj.AssemblyReference.cache
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo2\obj\Debug\ejemplo2.csproj.CoreCompileInputs.cache
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo2\obj\Debug\ejemplo2.exe
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo2\obj\Debug\ejemplo2.pdb
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo2\obj\Debug\ejemplo2.exe.config

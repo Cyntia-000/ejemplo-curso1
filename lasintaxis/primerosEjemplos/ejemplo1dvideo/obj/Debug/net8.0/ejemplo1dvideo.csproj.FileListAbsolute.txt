@@ -1,0 +1,14 @@
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\bin\Debug\net8.0\ejemplo1dvideo.exe
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\bin\Debug\net8.0\ejemplo1dvideo.deps.json
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\bin\Debug\net8.0\ejemplo1dvideo.runtimeconfig.json
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\bin\Debug\net8.0\ejemplo1dvideo.dll
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\bin\Debug\net8.0\ejemplo1dvideo.pdb
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\obj\Debug\net8.0\ejemplo1dvideo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\obj\Debug\net8.0\ejemplo1dvideo.AssemblyInfoInputs.cache
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\obj\Debug\net8.0\ejemplo1dvideo.AssemblyInfo.cs
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\obj\Debug\net8.0\ejemplo1dvideo.csproj.CoreCompileInputs.cache
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\obj\Debug\net8.0\ejemplo1dvideo.dll
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\obj\Debug\net8.0\refint\ejemplo1dvideo.dll
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\obj\Debug\net8.0\ejemplo1dvideo.pdb
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\obj\Debug\net8.0\ejemplo1dvideo.genruntimeconfig.cache
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\primerosEjemplos\ejemplo1dvideo\obj\Debug\net8.0\ref\ejemplo1dvideo.dll

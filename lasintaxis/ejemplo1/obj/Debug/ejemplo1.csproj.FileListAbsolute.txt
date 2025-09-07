@@ -1,0 +1,8 @@
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ejemplo1\bin\Debug\ejemplo1.exe.config
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ejemplo1\bin\Debug\ejemplo1.exe
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ejemplo1\bin\Debug\ejemplo1.pdb
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ejemplo1\obj\Debug\ejemplo1.csproj.AssemblyReference.cache
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ejemplo1\obj\Debug\ejemplo1.csproj.CoreCompileInputs.cache
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ejemplo1\obj\Debug\ejemplo1.exe
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ejemplo1\obj\Debug\ejemplo1.pdb
+C:\Users\cynti\OneDrive\Desktop\cursoc#_prog3\lasintaxis\ejemplo1\obj\Debug\ejemplo1.exe.config
